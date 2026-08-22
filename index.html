@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft Live Interaction</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.7;
+      color: #222;
+    }
+
+    h1, h2 {
+      color: #111;
+    }
+
+    .box {
+      background: #f5f5f5;
+      padding: 20px;
+      border-radius: 12px;
+      margin: 20px 0;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding-top: 20px;
+      border-top: 1px solid #ddd;
+      color: #666;
+      font-size: 14px;
+    }
+
+    a {
+      color: #0066cc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Minecraft Live Interaction</h1>
+
+  <p>
+    Minecraft Live Interaction은 YouTube 라이브 방송의 시청자 참여를
+    Minecraft Java Edition 서버의 게임 효과와 연동하기 위한 개인 방송용 소프트웨어입니다.
+  </p>
+
+  <div class="box">
+    <h2>주요 기능</h2>
+
+    <ul>
+      <li>YouTube 라이브 방송 상태 확인</li>
+      <li>좋아요 수 증가 감지</li>
+      <li>공개 구독자 정보 확인</li>
+      <li>YouTube 영상 댓글 확인</li>
+      <li>Super Chat 및 Super Sticker 이벤트 확인</li>
+      <li>YouTube 이벤트를 Minecraft RCON 명령으로 변환</li>
+    </ul>
+  </div>
+
+  <h2>작동 방식</h2>
+
+  <p>
+    애플리케이션은 사용자의 Google 계정 OAuth 인증을 통해
+    YouTube Data API에 접근합니다.
+  </p>
+
+  <p>
+    API를 통해 확인된 라이브 방송의 시청자 상호작용은
+    로컬에서 실행되는 Node.js 애플리케이션에서 처리되며,
+    Minecraft 서버의 RCON 기능을 통해 게임 내 효과로 전달됩니다.
+  </p>
+
+  <p>
+    예를 들어 라이브 방송 중 좋아요 수가 증가하거나,
+    공개 구독 또는 댓글이 확인되면 Minecraft 서버에서
+    아이템 지급, 몬스터 소환 또는 상태 효과가 실행될 수 있습니다.
+  </p>
+
+  <h2>사용 목적</h2>
+
+  <p>
+    이 애플리케이션은 YouTube 라이브 방송에서
+    시청자와 Minecraft 게임 플레이 사이의 상호작용을 강화하기 위한
+    개인 콘텐츠 제작 도구입니다.
+  </p>
+
+  <p>
+    YouTube API 데이터를 광고, 프로파일링, 데이터 판매 등의 목적으로 사용하지 않습니다.
+  </p>
+
+  <h2>사용하는 YouTube API 데이터</h2>
+
+  <p>
+    애플리케이션은 기능 제공을 위해 필요한 범위 내에서 다음 정보를 사용할 수 있습니다.
+  </p>
+
+  <ul>
+    <li>라이브 방송 정보</li>
+    <li>영상 통계 정보</li>
+    <li>공개 구독 정보</li>
+    <li>영상 댓글</li>
+    <li>라이브 채팅 및 Super Chat / Super Sticker 정보</li>
+  </ul>
+
+  <h2>데이터 처리</h2>
+
+  <p>
+    YouTube API에서 수신한 데이터는 Minecraft 게임 효과를 실행하기 위해
+    일시적으로 처리됩니다.
+  </p>
+
+  <p>
+    애플리케이션은 YouTube 사용자 데이터를 판매하거나
+    제3자에게 제공하지 않습니다.
+  </p>
+
+  <h2>개인정보처리방침</h2>
+
+  <p>
+    자세한 내용은 아래 개인정보처리방침에서 확인할 수 있습니다.
+  </p>
+
+  <p>
+    <a href="privacy.html">개인정보처리방침 보기</a>
+  </p>
+
+  <footer>
+    <p>Minecraft Live Interaction</p>
+    <p>Personal YouTube API Integration Project</p>
+  </footer>
+
+</body>
+</html>
